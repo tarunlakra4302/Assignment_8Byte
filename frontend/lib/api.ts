@@ -1,4 +1,4 @@
-// API client for calling backend routes
+
 
 import { PortfolioApiResponse } from '@/types/portfolio';
 import { logApiError } from '@/lib/utils/errorTracking';
